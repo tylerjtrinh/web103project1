@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css"/>
+    <link rel="stylesheet" href="/style.css"/>
+    <meta charset="UTF-8" />
+    <title>Book Shelf</title>
+  </head>
+  <body>
+    <h1>Book Shelf</h1>
+    <ul id="book-list"></ul>
+
+    <script>
+      fetch('/api/books')
+        .then(res => res.json())
+        .then(books => {
+          const list = document.getElementById('book-list')
+          books.forEach(book => {
+            const item = document.createElement('li')
+            item.style.listStyle = 'none'
+            item.innerHTML = `
+              <a href="/books/${book.id}" class="book-card">
+                <img src="${book.image}" alt="${book.title}" />
+                <div class="book-info">
+                  <h2>${book.title}</h2>
+                  <p class="author">${book.author}</p>
+                  <p class="genre">${book.genre} · ${book.year}</p>
+                  <p class="description">${book.description}</p>
+                  <span class="vibe">${book.vibe}</span>
+                </div>
+              </a>
+            `
+            list.appendChild(item)
+          })
+        })
+    </script>
+  </body>
+</html>

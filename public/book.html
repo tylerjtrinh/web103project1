@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css"/>
+    <link rel="stylesheet" href="/style.css"/>
+    <meta charset="UTF-8" />
+    <title>Book</title>
+  </head>
+  <body>
+    <main class="container">
+      <a href="/">← Back to shelf</a>
+      <div id="book-detail"></div>
+    </main>
+
+    <script>
+      const id = window.location.pathname.split('/').pop()
+
+      fetch(`/api/books/${id}`)
+        .then(res => res.json())
+        .then(book => {
+          document.title = book.title
+          document.getElementById('book-detail').innerHTML = `
+            <div class="book-detail">
+              <img src="${book.image}" alt="${book.title}" />
+              <div class="book-detail-info">
+                <h1>${book.title}</h1>
+                <p class="author">${book.author}</p>
+                <div class="book-meta">
+                  <span>${book.genre}</span>
+                  <span>${book.year}</span>
+                </div>
+                <p class="description">${book.description}</p>
+                <span class="vibe">${book.vibe}</span>
+              </div>
+            </div>
+          `
+        })
+    </script>
+  </body>
+</html>
