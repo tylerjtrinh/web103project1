@@ -26,14 +26,13 @@ The following **optional** features are implemented:
 
 ## Video Walkthrough
 
-**Note: please be sure to 
-
 Here's a walkthrough of implemented required features:
 
-<img src='http://i.imgur.com/link/to/your/gif/file.gif' title='Video Walkthrough' width='' alt='Video Walkthrough' />
+<img width="800" height="450" alt="web103project1-ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/f6f8edb0-0554-4fda-81c6-26a5f36b9c0d" />
+
 
 <!-- Replace this with whatever GIF tool you used! -->
-GIF created with ...  Add GIF tool here
+GIF created with Imgur  Add GIF tool here
 <!-- Recommended tools:
 [Kap](https://getkap.co/) for macOS
 [ScreenToGif](https://www.screentogif.com/) for Windows
