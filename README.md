@@ -1,10 +1,10 @@
-# WEB103 Project 1 - *Book Shelf*
+# WEB103 Project 2 - *Book Shelf*
 
 Submitted by: **Tyler Trinh**
 
-About this web app: **A list of books to read!**
+About this web app: **A list of books**
 
-Time spent: **3** hours
+Time spent: **2** hours
 
 ## Required Features
 
@@ -12,27 +12,17 @@ The following **required** functionality is completed:
 
 <!-- Make sure to check off completed functionality below -->
 - [X] **The web app uses only HTML, CSS, and JavaScript without a frontend framework**
-- [X] **The web app displays a title**
-- [X] **The web app displays at least five unique list items, each with at least three displayed attributes (such as title, text, and image)**
-- [X] **The user can click on each item in the list to see a detailed view of it, including all database fields**
-  - [X] **Each detail view should be a unique endpoint, such as as `localhost:3000/bosses/crystalguardian` and `localhost:3000/mantislords`**
-  - [X] *Note: When showing this feature in the video walkthrough, please show the unique URL for each detailed view. We will not be able to give points if we cannot see the implementation* 
-- [X] **The web app serves an appropriate 404 page when no matching route is defined**
-- [X] **The web app is styled using Picocss**
-
-The following **optional** features are implemented:
-
-- [X] The web app displays items in a unique format, such as cards rather than lists or animated list items
+- [X] **The web app is connected to a PostgreSQL database, with an appropriately structured database table for the list items**
+  - [X] **NOTE: Your walkthrough added to the README must include a view of your Render dashboard demonstrating that your Postgres database is available**
+  - [X]  **NOTE: Your walkthrough added to the README must include a demonstration of your table contents. Use the psql command 'SELECT * FROM tablename;' to display your table contents.**
 
 ## Video Walkthrough
 
 Here's a walkthrough of implemented required features:
-
-<img width="800" height="450" alt="web103project1-ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/f6f8edb0-0554-4fda-81c6-26a5f36b9c0d" />
-
+<img width="800" height="450" alt="web103project2-ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/920ef521-863e-4e77-b4c6-a749fa2d65eb" />
 
 <!-- Replace this with whatever GIF tool you used! -->
-GIF created with Imgur  Add GIF tool here
+GIF created with imgur  GIF tool here
 <!-- Recommended tools:
 [Kap](https://getkap.co/) for macOS
 [ScreenToGif](https://www.screentogif.com/) for Windows
